@@ -1,0 +1,34 @@
+{
+  "openai": {
+    "model": "gpt-4o",
+    "maxTokens": 300,
+    "temperature": 0.3
+  },
+  "images": {
+    "inputDir": "./images",
+    "supportedFormats": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".webp",
+      ".gif"
+    ],
+    "maxSizeMB": 20
+  },
+  "processing": {
+    "concurrency": 3,
+    "retryAttempts": 3,
+    "retryDelay": 1000,
+    "timeout": 30000
+  },
+  "lora": {
+    "mode": "style",
+    "masterPrompt": "Describe exactly what you see in this image using direct, factual language. Focus on objects, people, clothing, colors, lighting conditions, textures, materials, spatial relationships, and visual composition. Use simple, clear sentences without artistic interpretation or style analysis.",
+    "styleDescription": "Focus on visual elements that define the artistic approach: lighting quality, color treatment, composition techniques, and visual presentation methods",
+    "additionalInstructions": "Write in plain descriptive sentences. Avoid phrases like 'this image shows', 'the image depicts', 'we can see', or 'there appears to be'. Start directly with what is visible. Do not analyze artistic style, mood, or meaning - only describe the concrete visual elements present in the image."
+  },
+  "output": {
+    "overwriteExisting": false,
+    "includeMetadata": false
+  }
+}
